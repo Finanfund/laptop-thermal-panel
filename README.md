@@ -4,6 +4,9 @@
 
 [观看 22 秒操作演示（MP4）](docs/media/thermal-panel-demo.mp4) · [打开监控总览图](docs/media/overview.png) · [打开 GPU 策略图](docs/media/gpu-policy.png)
 
+https://github.com/user-attachments/assets/cfdb34da-2889-455b-aaa9-077548aad623
+
+
 ### 三种启动方式
 
 | 启动参数 | 可以做什么 | 会不会改硬件 |
